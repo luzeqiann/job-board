@@ -1,5 +1,27 @@
 [
   {
+    "id": "tencent_2112375607512969216",
+    "company": "腾讯",
+    "title": "企业微信-AI产品经理-搜索方向（WXG）",
+    "location": "广州",
+    "locationCity": "广州",
+    "jobType": "社招",
+    "category": "大模型应用",
+    "postDate": "2026-12-08",
+    "collectDate": "2026-12-08T10:55:35.589430+08:00",
+    "isNew": true,
+    "url": "http://careers.tencent.com/jobdesc.html?postId=2112375607512969216",
+    "description": "1.负责企业微信内的搜索产品功能与策略设计，覆盖全局搜索、PC 端主搜、聊天内搜索等场景，结合 AI 与大模型能力（如语义理解、意图判断、结果质量等）持续优化用户找人、找群、找内容的搜索体验；\r\n2.深入理解用户的搜索行为和预期，基于用户行为数据与反馈，制定并落地合理的产品策略；\r\n3.关注各客户端、各结果类型下的搜索体验，持续打磨体验细节。",
+    "requirements": "1.本科及以上学历，2 年及以上搜索 / 推荐 / 策略产品经验优先；\r\n2.理解搜索的基本链路与主要技术原理，熟悉召回、排序、相关性等环节；\r\n3.对数据有敏感度，善于观察和分析，能发现关键问题、分清主次，具备较好的逻辑抽象与框架性思考能力。",
+    "salary": "面议",
+    "source": "tencent",
+    "sourceUrl": "https://careers.tencent.com",
+    "tags": [
+      "AI",
+      "大模型"
+    ]
+  },
+  {
     "id": "tencent_2095061149577035776",
     "company": "腾讯",
     "title": "智能体-全栈测试工程师（WorkBuddy方向）（CSIG）",
@@ -7,7 +29,7 @@
     "locationCity": "深圳",
     "jobType": "社招",
     "category": "提示词工程",
-    "postDate": "2026-12-07",
+    "postDate": "2026-12-08",
     "collectDate": "2026-12-02T19:38:52.919473+08:00",
     "isNew": false,
     "url": "http://careers.tencent.com/jobdesc.html?postId=2095061149577035776",
@@ -33,7 +55,7 @@
     "locationCity": "广州",
     "jobType": "社招",
     "category": "大模型应用",
-    "postDate": "2026-12-07",
+    "postDate": "2026-12-08",
     "collectDate": "2026-12-01T11:33:41.935035+08:00",
     "isNew": false,
     "url": "http://careers.tencent.com/jobdesc.html?postId=2127416929068167168",
@@ -56,7 +78,7 @@
     "locationCity": "广州",
     "jobType": "社招",
     "category": "AI产品",
-    "postDate": "2026-12-07",
+    "postDate": "2026-12-08",
     "collectDate": "2026-12-01T11:33:41.935035+08:00",
     "isNew": false,
     "url": "http://careers.tencent.com/jobdesc.html?postId=2094685086845939712",
@@ -77,7 +99,7 @@
     "locationCity": "广州",
     "jobType": "社招",
     "category": "提示词工程",
-    "postDate": "2026-12-07",
+    "postDate": "2026-12-08",
     "collectDate": "2026-11-28T05:57:07.114544+08:00",
     "isNew": false,
     "url": "http://careers.tencent.com/jobdesc.html?postId=1934984932162117632",
@@ -102,7 +124,7 @@
     "locationCity": "广州",
     "jobType": "社招",
     "category": "大模型应用",
-    "postDate": "2026-12-07",
+    "postDate": "2026-12-08",
     "collectDate": "2026-11-28T05:57:07.114544+08:00",
     "isNew": false,
     "url": "http://careers.tencent.com/jobdesc.html?postId=2038501839850336256",
@@ -125,7 +147,7 @@
     "locationCity": "广州",
     "jobType": "社招",
     "category": "AI产品",
-    "postDate": "2026-12-07",
+    "postDate": "2026-12-08",
     "collectDate": "2026-11-24T08:40:50.178581+08:00",
     "isNew": false,
     "url": "http://careers.tencent.com/jobdesc.html?postId=2082723377528877056",
@@ -146,7 +168,7 @@
     "locationCity": "广州",
     "jobType": "社招",
     "category": "大模型应用",
-    "postDate": "2026-12-07",
+    "postDate": "2026-12-08",
     "collectDate": "2026-11-28T05:57:07.114544+08:00",
     "isNew": false,
     "url": "http://careers.tencent.com/jobdesc.html?postId=2101537293146959872",
@@ -169,7 +191,7 @@
     "locationCity": "广州",
     "jobType": "社招",
     "category": "AI产品",
-    "postDate": "2026-12-07",
+    "postDate": "2026-12-08",
     "collectDate": "2026-11-04T04:09:34.293438+08:00",
     "isNew": false,
     "url": "http://careers.tencent.com/jobdesc.html?postId=1880770535693004800",
@@ -181,6 +203,27 @@
     "tags": [
       "AI",
       "Agent"
+    ]
+  },
+  {
+    "id": "gdut_2572155",
+    "company": "彩讯科技股份有限公司",
+    "title": "AI产品经理",
+    "location": "| 广东省广州市海珠区 | 全职 | 硕士",
+    "locationCity": "广州",
+    "jobType": "校招",
+    "category": "AI产品",
+    "postDate": "2026-03-13",
+    "collectDate": "2026-12-08T10:55:35.590157+08:00",
+    "isNew": true,
+    "url": "https://career.gdut.edu.cn/job/view/id/2572155",
+    "description": "",
+    "requirements": "",
+    "salary": "11000-18000",
+    "source": "gdut",
+    "sourceUrl": "https://career.gdut.edu.cn",
+    "tags": [
+      "AI"
     ]
   }
 ]
