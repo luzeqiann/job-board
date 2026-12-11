@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-10T11:59:39.077356+08:00",
-  "totalJobs": 12,
-  "newJobsThisRun": 4,
+  "lastRun": "2026-12-11T14:27:02.924628+08:00",
+  "totalJobs": 9,
+  "newJobsThisRun": 5,
   "statusPerSource": {
     "tencent": "success",
     "gdut": "success",
