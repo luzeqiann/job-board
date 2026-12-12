@@ -1,0 +1,15 @@
+{
+  "lastRun": "2026-12-12T14:25:24.656540+08:00",
+  "totalJobs": 9,
+  "newJobsThisRun": 4,
+  "statusPerSource": {
+    "tencent": "success",
+    "gdut": "success",
+    "netease": "success",
+    "huawei": "success",
+    "state_owned": "success",
+    "bytedance": "success",
+    "alibaba": "success"
+  },
+  "errors": []
+}

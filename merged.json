@@ -1,0 +1,202 @@
+[
+  {
+    "id": "tencent_2086789748948643840",
+    "company": "腾讯",
+    "title": "微信小程序-大模型应用开发工程师-智能体方向（WXG）",
+    "location": "广州",
+    "locationCity": "广州",
+    "jobType": "社招",
+    "category": "大模型应用",
+    "postDate": "2026-12-12",
+    "collectDate": "2026-12-11T14:27:02.920609+08:00",
+    "isNew": true,
+    "url": "http://careers.tencent.com/jobdesc.html?postId=2086789748948643840",
+    "description": "1.负责小程序智能体的探索与相关 Agent 工程的搭建，包括不限于行为理解、生成式 UI、可观测、复杂任务调度等；\n2.持续追踪前沿技术动态，并结合小程序生态，推动研究成果的业务验证和落地转化。",
+    "requirements": "1.1 年及以上工作经验，本科及以上学历，计算机基础扎实；\r\n2.对大型语言模型（LLM）及其应用开发（如Agent、Harness、MCP/A2A）有深入理解和实践经验；\r\n3.至少精通一门编程语言，具备扎实的系统设计能力，熟悉前后端全栈开发；\r\n4.具备较好的优化意识，有较强的问题分析解决能力，有较好的沟通能力，责任心强，有热情。",
+    "salary": "面议",
+    "source": "tencent",
+    "sourceUrl": "https://careers.tencent.com",
+    "tags": [
+      "大模型",
+      "LLM",
+      "Agent"
+    ]
+  },
+  {
+    "id": "tencent_1880770535693004800",
+    "company": "腾讯",
+    "title": "企业微信-AI产品经理-智能助理Agent（WXG）",
+    "location": "广州",
+    "locationCity": "广州",
+    "jobType": "社招",
+    "category": "AI产品",
+    "postDate": "2026-12-12",
+    "collectDate": "2026-11-04T04:09:34.293438+08:00",
+    "isNew": false,
+    "url": "http://careers.tencent.com/jobdesc.html?postId=1880770535693004800",
+    "description": "1.负责企业微信内的基础模块和AI功能的相关产品策划工作，具体包括但不限于基础功能的策略制定、功能设计及推动上线；\r\n2.主要负责的功能模块是企业微信AI相关功能、主框架、基础IM体验、基础管理体验等；\r\n3.持续了解企业通讯工具、协同工具、企业微信与AI结合的需求和体验提升。",
+    "requirements": "1.对产品设计有饱满热情，在功能策划上有一定经验和能力；\n2.对AI有一定经验或者知识积累，且有结合用户视角理解的能力；\n3.善于观察和分析，善于发现关键问题，分清主次矛盾，具备很好的逻辑抽象能力，和框架系统思考的能力；\n4.有机会洞察能力，面对产品增长的瓶颈，有意愿突破难解的问题，寻找可能的出口尝试。",
+    "salary": "面议",
+    "source": "tencent",
+    "sourceUrl": "https://careers.tencent.com",
+    "tags": [
+      "AI",
+      "Agent"
+    ]
+  },
+  {
+    "id": "tencent_2009212421759193088",
+    "company": "腾讯",
+    "title": "企业微信-AI产品体验设计师（WXG）",
+    "location": "广州",
+    "locationCity": "广州",
+    "jobType": "社招",
+    "category": "AI产品",
+    "postDate": "2026-12-12",
+    "collectDate": "2026-12-10T11:59:39.073045+08:00",
+    "isNew": true,
+    "url": "http://careers.tencent.com/jobdesc.html?postId=2009212421759193088",
+    "description": "1.负责企业微信移动端/桌面端/web端等设计工作；\n2.参与产品初期的构思讨论，分析需求与目标，输出完整的设计方案跟进并执行落地；\n3.注重体验，持续推动产品优化体验与更新。",
+    "requirements": "1.本科及以上学历，2年及以上UI设计工作经验；\r\n2.热爱设计，有良好的设计审美与创意表现；注重细节，对各端设计规范和原则有一定的理解；\r\n3.有良好的逻辑能力，能够应用相关交互设计方法对设计方案有合理的推导，并能有效的进行验证；\r\n4.自驱、有创作激情、创新欲望和责任感；有团队精神。",
+    "salary": "面议",
+    "source": "tencent",
+    "sourceUrl": "https://careers.tencent.com",
+    "tags": [
+      "AI"
+    ]
+  },
+  {
+    "id": "tencent_1985253844522782720",
+    "company": "腾讯",
+    "title": "企业微信-AI产品经理-智能机器人（WXG）",
+    "location": "广州",
+    "locationCity": "广州",
+    "jobType": "社招",
+    "category": "AI应用工程师",
+    "postDate": "2026-12-12",
+    "collectDate": "2026-12-10T11:59:39.073045+08:00",
+    "isNew": true,
+    "url": "http://careers.tencent.com/jobdesc.html?postId=1985253844522782720",
+    "description": "1. 负责企业微信AI智能机器人相关产品策划工作，具体包括但不限于功能的策略制定、功能设计及推动上线；\n2. 主要负责企业场景下的智能体搭建服务，包括企业应用服务、数据与AI的结合，提供产品解决方案；\n3. 持续了解企业AI应用场景，与更多生态伙伴合作，帮助用户解决问题并为企业微信带来增长。",
+    "requirements": "1. 在产品功能策划上有一定经验和能力，愿意投身toB领域；\n2. 沟通能力好，善于观察和分析，具备很好的逻辑抽象、框架思考以及技术理解能力；\n3. 有AI相关背景优先。",
+    "salary": "面议",
+    "source": "tencent",
+    "sourceUrl": "https://careers.tencent.com",
+    "tags": [
+      "AI"
+    ]
+  },
+  {
+    "id": "tencent_2102933911133929472",
+    "company": "腾讯",
+    "title": "AI Infra 操作系统SRE工程师（TEG）",
+    "location": "深圳",
+    "locationCity": "深圳",
+    "jobType": "社招",
+    "category": "智能客服",
+    "postDate": "2026-12-12",
+    "collectDate": "2026-12-10T11:59:39.073045+08:00",
+    "isNew": true,
+    "url": "http://careers.tencent.com/jobdesc.html?postId=2102933911133929472",
+    "description": "1.负责 TencentOS在公司内外部业务的技术支持与问题闭环，覆盖装机部署、版本升级、运行时故障、性能异常等全场景；\r\n2.承接线上疑难问题的定位与根因分析，涉及内核（调度/内存/IO/网络）、文件系统、容器与虚拟化环境，能独立输出分析报告并推动修复上线；\r\n3.支撑服务器硬件适配与交付流程（PVT 阶段验证、驱动/固件兼容性、批量装机与 PXE 自动化部署）；\r\n4.面向业务方做性能调优与容量优化建议，沉淀调优基线与最佳实践；\r\n5.推动支持工作的产品化与自动化：完善知识库、丰富诊断工具与巡检脚本、参与智能客服问答语料与效果评测，持续降低人工支持占比。",
+    "requirements": "1.本科及以上，计算机相关专业，3 年以上 Linux 系统运维、内核或技术支持经验；\r\n2.扎实的 Linux 系统原理基础，熟练使用 perf、ftrace、eBPF、systemtap、crash 等工具，有内核 crash / hang / 性能劣化排查实战经验；\r\n3.熟悉服务器硬件体系（CPU/内存/存储/网卡）与常见故障表现，了解 RAID、NVMe、RDMA、bond 等技术；\r\n4.熟练掌握 Shell/Python，具备自动化工具或平台开发能力；\r\n5.具备良好的客户沟通与文档撰写能力，能在高压故障场景下清晰推进协同。",
+    "salary": "面议",
+    "source": "tencent",
+    "sourceUrl": "https://careers.tencent.com",
+    "tags": [
+      "AI",
+      "Python"
+    ]
+  },
+  {
+    "id": "tencent_2125498840730746880",
+    "company": "腾讯",
+    "title": "企业微信-AI产品经理-商业化方向（WXG）",
+    "location": "广州",
+    "locationCity": "广州",
+    "jobType": "社招",
+    "category": "AI产品",
+    "postDate": "2026-12-12",
+    "collectDate": "2026-12-09T08:01:47.205635+08:00",
+    "isNew": false,
+    "url": "http://careers.tencent.com/jobdesc.html?postId=2125498840730746880",
+    "description": "1.负责企业微信 AI 产品的商业化策略与产品设计，包括收费模式、定价、套餐与权益、试用机制，以及购买、升级和续费流程，推动方案上线并持续迭代；\r\n2.持续研究市场主流 AI 产品的收费策略，结合竞品研究、客户访谈和使用数据，识别不同类型企业客户的付费需求与意愿，验证定价和套餐设计；\r\n3.建立从试用到付费、续费的指标体系。跟踪使用量、付费转化率、续费率、收入及推理成本，评估策略效果并推动优化。",
+    "requirements": "1.本科及以上学历，3年及以上产品经理工作经验；\r\n2.熟悉主流 AI 产品的收费模式，理解按席位、按用量、订阅套餐等模式的适用场景，具备客户付费意愿、计费方式及收入与成本的综合分析能力；\r\n3.具备良好的产品策划与跨团队推进能力，能够独立推动商业化方案设计、上线及持续迭代；\r\n4.对数据敏感，能够及时发现并定位指标变化的原因，调整策略并快速验证。",
+    "salary": "面议",
+    "source": "tencent",
+    "sourceUrl": "https://careers.tencent.com",
+    "tags": [
+      "AI"
+    ]
+  },
+  {
+    "id": "tencent_2095061149577035776",
+    "company": "腾讯",
+    "title": "智能体-全栈测试工程师（WorkBuddy方向）（CSIG）",
+    "location": "深圳",
+    "locationCity": "深圳",
+    "jobType": "社招",
+    "category": "提示词工程",
+    "postDate": "2026-12-12",
+    "collectDate": "2026-12-02T19:38:52.919473+08:00",
+    "isNew": false,
+    "url": "http://careers.tencent.com/jobdesc.html?postId=2095061149577035776",
+    "description": "1.负责腾讯WorkBuddy/CodeBuddy/Miora等智能体产品质量保障及 AI测试Agent建设工作，推动Agent产品质量体系建设；\r\n2.负责 Agent 多维度测试体系的设计与持续演进，覆盖Agent白盒测试、端到端功能测试、自动化测试、专项测试等；\r\n3.针对 Prompt、RAG、Tool Use 等核心环节，研发自动化测试工具、自动化评估工具（如 LLM-as-a-Judge），将模糊的生成式体验转化为可量化的技术指标；\r\n4.分析从代码变更、架构调整到模型策略优化全过程中的工程与算法风险，建立覆盖全链路的异常检测与预警机制；\r\n5.参与技术攻关，解决复杂测试问题，并积极推动测试技术创新。持续优化测试流程、方法和工具，提升团队测试效能。",
+    "requirements": "1.本科及以上学历，计算机科学、软件工程、人工智能或相关专业；\r\n2.熟悉 Python 或 Go，具备扎实的计算机基础，有大型复杂系统测试开发经验，熟悉性能调优、全链路追踪或自动化基建者优先；\r\n3.理解大模型基本原理，有 Agent 架构或策略质量保障经验，能独立设计效果度量标准；\r\n4.能解决传统的逻辑缺陷、性能瓶颈等确定性问题，也能通过数据驱动、概率统计等手段应对模型输出的不确定性挑战；\r\n5.具备良好的业务体感与数据敏感度，能够快速跟进 AI 领域前沿技术并转化为实际的质量保障手段。具备自驱力，对提升测试效率有持续思考和推动能力。",
+    "salary": "面议",
+    "source": "tencent",
+    "sourceUrl": "https://careers.tencent.com",
+    "tags": [
+      "AI",
+      "大模型",
+      "LLM",
+      "RAG",
+      "Agent",
+      "Python"
+    ]
+  },
+  {
+    "id": "tencent_2127416929068167168",
+    "company": "腾讯",
+    "title": "企业微信-AI产品经理-Agent评测方向（WXG）",
+    "location": "广州",
+    "locationCity": "广州",
+    "jobType": "社招",
+    "category": "大模型应用",
+    "postDate": "2026-12-12",
+    "collectDate": "2026-12-01T11:33:41.935035+08:00",
+    "isNew": false,
+    "url": "http://careers.tencent.com/jobdesc.html?postId=2127416929068167168",
+    "description": "1.制定评测标准。 围绕信息查找、内容总结和任务执行等场景，明确什么样的结果符合用户预期，制定评分规则和上线验收标准；\r\n2.建设评测集和评测流程。 从真实用户请求和线上失败案例中提炼样本，结合人工评测与自动评测，持续校准评分结果；\r\n3.推动效果优化。 结合用户反馈、线上数据和执行日志定位问题，协同算法、研发团队推进优化；\r\n4.评估模型与路由策略。 比较不同方案在各类办公任务中的结果质量、成功率和耗时。",
+    "requirements": "1.本科及以上学历，3年及以上工作经验；\n2.有 AI 产品、策略产品、数据产品或搜索推荐相关经验，能独立负责从问题定义到效果验证的完整项目；\n3.理解大模型和 Agent 的工作机制，熟悉上下文检索、工具调用或多步骤任务执行，能将体验问题拆解为可复现、可评估的具体问题；\n4.具备数据分析与实验设计能力，能完成样本抽样、指标设计、案例归因和结果解读；\n5.具备良好的产品判断和跨团队协作能力，能将评测发现转化为明确的产品或算法需求，并推动落地。",
+    "salary": "面议",
+    "source": "tencent",
+    "sourceUrl": "https://careers.tencent.com",
+    "tags": [
+      "AI",
+      "大模型",
+      "Agent"
+    ]
+  },
+  {
+    "id": "tencent_2094685086845939712",
+    "company": "腾讯",
+    "title": "企业微信-AI产品经理-语音方向（WXG）",
+    "location": "广州",
+    "locationCity": "广州",
+    "jobType": "社招",
+    "category": "AI产品",
+    "postDate": "2026-12-12",
+    "collectDate": "2026-12-01T11:33:41.935035+08:00",
+    "isNew": false,
+    "url": "http://careers.tencent.com/jobdesc.html?postId=2094685086845939712",
+    "description": "1.负责企业微信内的AI语音相关产品策划工作，具体包括但不限于功能的策略制定、功能设计及推动上线；\n2.联动算法/工程/数据团队，推进AI语音能力在企业微信主框架以及业务场景中的落地，持续优化识别准确率、速度、留存等关键效果指标；\n3.持续了解企业通讯工具、协同工具、企业微信与各个行业和场景结合的需求和体验提升。",
+    "requirements": "1.对产品设计有饱满热情，在功能策划上有一定经验和能力，有语音、自然语言处理、AI产品落地经验为佳；\n2.善于观察和分析，善于发现关键问题，分清主次矛盾，具备很好的逻辑抽象能力，和框架系统思考的能力；\n3.具备敏锐的用户感知力，有机会洞察能力，对产品体验有极致追求，能够主动发现并解决问题。",
+    "salary": "面议",
+    "source": "tencent",
+    "sourceUrl": "https://careers.tencent.com",
+    "tags": [
+      "AI"
+    ]
+  }
+]
