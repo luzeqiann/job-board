@@ -7,7 +7,7 @@
     "locationCity": "广州",
     "jobType": "社招",
     "category": "AI产品",
-    "postDate": "2026-12-25",
+    "postDate": "2026-12-26",
     "collectDate": "2026-12-17T05:38:07.176315+08:00",
     "isNew": false,
     "url": "http://careers.tencent.com/jobdesc.html?postId=2100482610328420352",
@@ -28,7 +28,7 @@
     "locationCity": "深圳",
     "jobType": "社招",
     "category": "自动化测试",
-    "postDate": "2026-12-25",
+    "postDate": "2026-12-26",
     "collectDate": "2026-12-16T14:23:06.431301+08:00",
     "isNew": false,
     "url": "http://careers.tencent.com/jobdesc.html?postId=2100399124452130816",
@@ -51,7 +51,7 @@
     "locationCity": "深圳",
     "jobType": "社招",
     "category": "自动化测试",
-    "postDate": "2026-12-25",
+    "postDate": "2026-12-26",
     "collectDate": "2026-12-16T14:23:06.431301+08:00",
     "isNew": false,
     "url": "http://careers.tencent.com/jobdesc.html?postId=2100396691214745600",
@@ -74,7 +74,7 @@
     "locationCity": "广州",
     "jobType": "社招",
     "category": "AI产品",
-    "postDate": "2026-12-25",
+    "postDate": "2026-12-26",
     "collectDate": "2026-12-15T18:35:51.187692+08:00",
     "isNew": false,
     "url": "http://careers.tencent.com/jobdesc.html?postId=2054462480285085696",
@@ -95,7 +95,7 @@
     "locationCity": "广州",
     "jobType": "社招",
     "category": "大模型应用",
-    "postDate": "2026-12-25",
+    "postDate": "2026-12-26",
     "collectDate": "2026-12-15T18:35:51.187692+08:00",
     "isNew": false,
     "url": "http://careers.tencent.com/jobdesc.html?postId=1978467627152072704",
@@ -109,27 +109,6 @@
       "大模型",
       "LLM",
       "Agent"
-    ]
-  },
-  {
-    "id": "tencent_2094685086845939712",
-    "company": "腾讯",
-    "title": "企业微信-AI产品经理-语音方向（WXG）",
-    "location": "广州",
-    "locationCity": "广州",
-    "jobType": "社招",
-    "category": "AI产品",
-    "postDate": "2026-12-25",
-    "collectDate": "2026-12-01T11:33:41.935035+08:00",
-    "isNew": false,
-    "url": "http://careers.tencent.com/jobdesc.html?postId=2094685086845939712",
-    "description": "1.负责企业微信内的AI语音相关产品策划工作，具体包括但不限于功能的策略制定、功能设计及推动上线；\n2.联动算法/工程/数据团队，推进AI语音能力在企业微信主框架以及业务场景中的落地，持续优化识别准确率、速度、留存等关键效果指标；\n3.持续了解企业通讯工具、协同工具、企业微信与各个行业和场景结合的需求和体验提升。",
-    "requirements": "1.对产品设计有饱满热情，在功能策划上有一定经验和能力，有语音、自然语言处理、AI产品落地经验为佳；\n2.善于观察和分析，善于发现关键问题，分清主次矛盾，具备很好的逻辑抽象能力，和框架系统思考的能力；\n3.具备敏锐的用户感知力，有机会洞察能力，对产品体验有极致追求，能够主动发现并解决问题。",
-    "salary": "面议",
-    "source": "tencent",
-    "sourceUrl": "https://careers.tencent.com",
-    "tags": [
-      "AI"
     ]
   }
 ]
